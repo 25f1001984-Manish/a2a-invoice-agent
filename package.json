@@ -1,0 +1,19 @@
+{
+  "name": "a2a-invoice-agent",
+  "version": "1.0.0",
+  "description": "A2A 1.0 HTTP+JSON Invoice Action Agent",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "uuid": "^9.0.1"
+  }
+}
